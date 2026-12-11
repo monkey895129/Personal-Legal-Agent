@@ -187,9 +187,9 @@ python -m legal_agent.cli generate-docx --context draft_context.json
   "evidence": [
     {
       "exhibit_number": "附件一",
-      "content": "告訴人噗浪帳號頁面截圖",
-      "filename": "我的plurk帳號頁面.png",
-      "label": "告訴人噗浪帳號"
+      "content": "告訴人臉書帳號頁面截圖",
+      "filename": "我的臉書帳號頁面.png",
+      "label": "告訴人臉書帳號"
     }
   ],
   "evidence_extra_columns": ["description"],
